@@ -3011,6 +3011,8 @@ def meal_symptom_forecast(req: MealForecastRequest) -> MealForecastResponse:
 from scanner import fetch_product
 
 
+import utils.transport
+import utils.session
 class BarcodeRequest(BaseModel):
     code: str
 
