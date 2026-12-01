@@ -10,6 +10,11 @@ USDA:    FoodData Central REST API via USDA_API_KEY from .env
 
 from __future__ import annotations
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 import json
 import hashlib
 import re
@@ -3011,6 +3016,8 @@ def meal_symptom_forecast(req: MealForecastRequest) -> MealForecastResponse:
 from scanner import fetch_product
 
 
+import utils.transport
+import utils.session
 class BarcodeRequest(BaseModel):
     code: str
 
